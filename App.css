@@ -1,0 +1,63 @@
+/* Make sure the container takes full viewport */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  display: flex;
+  height: 100vh; /* full screen height */
+}
+
+/* Left side with gradient and centered login box */
+.left {
+  flex: 1;
+  background: linear-gradient(to bottom, #6a5acd, #9370db);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Login box styling */
+.login-box {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+}
+
+.login-box h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.login-box input {
+  margin-bottom: 1rem;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.login-box button {
+  padding: 0.7rem;
+  border: none;
+  border-radius: 5px;
+  background-color: #6a5acd;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.login-box button:hover {
+  background-color: #5a4ab8;
+}
+
+/* Right side dark background */
+.right {
+  flex: 2;
+  background-color: #1c1c1c;
+}
